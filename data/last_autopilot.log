@@ -9,7 +9,7 @@ ERROR: All 39 Pexels candidates were already used by ID or SHA-256.
 Gemini storyboard unavailable (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent); using local fallback storyboard.
 [openai] refinement unavailable (429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions); keeping original storyboard.
 [pipeline] storyboard ready: ranking / 5 scenes
-[tts] ElevenLabs unavailable (ElevenLabs voice list HTTP 401: {"detail":{"type":"authentication_error","code":"unauthorized","message":"Invalid API key","status":"invalid_api_key","request_id":"40b871e6a451cf92a1922f6057b235e4"}}); using neural fallback.
+[tts] ElevenLabs unavailable (ElevenLabs voice list HTTP 401: {"detail":{"type":"authentication_error","code":"unauthorized","message":"Invalid API key","status":"invalid_api_key","request_id":"96091a3c173d0a16f62f4ff1bdb8f9ef"}}); using neural fallback.
 [tts] Fallback voice=en-US-GuyNeural
 [pipeline] persistent Pexels history: 1214 IDs + 1214 hashes blocked
 [pipeline] rendering scene 1/5: rank 5 (4.5s)
