@@ -1,4 +1,4 @@
-ERROR: All 35 Pexels candidates were already used by ID or SHA-256.
+ERROR: All 37 Pexels candidates were already used by ID or SHA-256.
 [topics] Gemini topic generation failed: 401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent
 [autopilot] YouTube signals: 20
 [autopilot] Gemini topic candidates: 7
@@ -9,7 +9,7 @@ ERROR: All 35 Pexels candidates were already used by ID or SHA-256.
 Gemini storyboard unavailable (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent); using local fallback storyboard.
 [openai] refinement unavailable (429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions); keeping original storyboard.
 [pipeline] storyboard ready: ranking / 5 scenes
-[tts] ElevenLabs unavailable (ElevenLabs voice list HTTP 401: {"detail":{"type":"authentication_error","code":"unauthorized","message":"Invalid API key","status":"invalid_api_key","request_id":"79fec26031d0d58f6a9d2cbbeeacbbec"}}); using neural fallback.
+[tts] ElevenLabs unavailable (ElevenLabs voice list HTTP 401: {"detail":{"type":"authentication_error","code":"unauthorized","message":"Invalid API key","status":"invalid_api_key","request_id":"74f1705d0c46ef6aa4592ba005cdda4e"}}); using neural fallback.
 [tts] Fallback voice=en-US-GuyNeural
 [pipeline] persistent Pexels history: 1229 IDs + 1229 hashes blocked
 [pipeline] rendering scene 1/5: rank 5 (4.5s)
@@ -35,6 +35,7 @@ Gemini storyboard unavailable (401 Client Error: Unauthorized for url: https://g
 [pexels] download failed, skipping id=8473591: Failed to download Pexels video after 5 attempts: Pexels returned an empty video file
 [pexels] rejected visually duplicate clip: id=7767243 distance<0.180
 [pexels] rejected visually duplicate clip: id=4838264 distance<0.180
+[pexels] rejected visually duplicate clip: id=8798420 distance<0.180
 [pexels] rejected visually duplicate clip: id=7295980 distance<0.180
 [pexels] rejected visually duplicate clip: id=41495816 distance<0.180
 [pexels] rejected visually duplicate clip: id=14328225 distance<0.180
@@ -44,6 +45,7 @@ Gemini storyboard unavailable (401 Client Error: Unauthorized for url: https://g
 [pexels] rejected visually duplicate clip: id=38557396 distance<0.180
 [pexels] rejected visually duplicate clip: id=7485814 distance<0.180
 [pexels] rejected visually duplicate clip: id=38465012 distance<0.180
+[pexels] download failed, skipping id=8819490: Failed to download Pexels video after 5 attempts: Pexels returned an empty video file
 [pexels] rejected visually duplicate clip: id=37571724 distance<0.180
 [pexels] download failed, skipping id=6650589: Failed to download Pexels video after 5 attempts: Pexels returned an empty video file
 [pexels] rejected visually duplicate clip: id=7482886 distance<0.180
@@ -82,4 +84,4 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/THE-NEW-THING/THE-NEW-THING/pexels_visuals.py", line 354, in make_scene
     raise RuntimeError(f"All {len(candidates)} Pexels candidates were already used by ID or SHA-256.")
-RuntimeError: All 35 Pexels candidates were already used by ID or SHA-256.
+RuntimeError: All 37 Pexels candidates were already used by ID or SHA-256.
